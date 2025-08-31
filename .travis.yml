@@ -1,0 +1,4 @@
+dist: noble
+language: shell
+script: echo "Hello world!"
+install: skip
